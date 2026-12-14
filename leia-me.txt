@@ -1,0 +1,93 @@
+FAZENDA INTELIGENTE: aplicativo de gestão de rebanho leiteiro
+=========================================================
+
+CONTA E SINCRONIZAÇÃO ENTRE APARELHOS
+- Cada produtor tem a sua conta (nome, e-mail e senha). Na primeira vez, toque em "Criar conta"
+  e abra o link de confirmação que chega por e-mail.
+- Entre com o mesmo e-mail e senha no computador, no tablet e no celular: todos mostram os mesmos dados.
+- O que for cadastrado, editado ou excluído em um aparelho aparece nos outros sozinho, em poucos segundos.
+- Esqueceu a senha? Na tela de entrar, toque em "Esqueci minha senha" e siga o link do e-mail.
+- O app continua conectado ao fechar e abrir de novo. Para sair, use "Sair" no menu ou em Configurações.
+- Sem internet o app continua funcionando: as alterações ficam guardadas e são enviadas sozinhas
+  quando a conexão voltar. O menu mostra "Sincronizado", "Enviando…" ou "Sem internet".
+- Cada conta só vê os próprios dados.
+- Dados antigos: se o aparelho já tinha dados de antes das contas, o app oferece copiá-los para a conta.
+  Nada é apagado do aparelho e repetir a cópia não duplica nada (também dá para fazer na tela Backup).
+
+O QUE TEM NO APP
+- Menu: no computador, as telas ficam na barra lateral. No celular, toque no botão de três
+  traços no canto de cima para abrir o menu com todas as telas e o seu cadastro.
+- Cadastro: na primeira vez que o app abre, ele pede o nome do produtor e o nome da fazenda.
+  Dá para pular ("Fazer depois") e fazer mais tarde. Para mudar os dados, toque no seu nome
+  na barra lateral ou no menu do celular, na bolinha com as iniciais no Início (celular) ou na tela Backup.
+  O cadastro fica guardado no aparelho e vai junto no arquivo de backup.
+- Início: resumo do rebanho por categoria, leite de hoje, saldo do mês e partos próximos.
+- Rebanho: cadastro com nome, número do brinco, categoria (vaca em lactação, vaca seca,
+  vaca prenha, bezerra ou bezerro) e idade. Só o nome e a categoria são obrigatórios;
+  brinco, idade (ou data de nascimento do bezerro) e os demais dados são opcionais. Para tirar um animal do rebanho, o app pergunta
+  se ele foi vendido ou morreu. Os animais retirados ficam na aba "Baixas".
+- Leite: lista só as vacas em lactação. Toque na vaca, digite quanto leite foi pesado e salve.
+  Há duas ordenhas por dia (manhã e tarde) e um resumo dos últimos dias.
+- Financeiro: anote despesas e receitas, veja o total por mês e para onde foi o dinheiro.
+- Calendário: mostra sozinho a previsão de parto, a data de secagem e a data de desmame,
+  em uma grade do mês e em uma lista, com o que está atrasado ou vence em breve no topo.
+  Um número vermelho no menu avisa quantos itens estão atrasados ou vencem hoje.
+- Backup: baixe uma cópia de todos os dados e restaure em outro aparelho.
+
+REPRODUÇÃO, SECAGEM E DESMAME (como o app calcula)
+- Vacas (em lactação, secas ou prenhas): no fim do cadastro, marque "Foi inseminada ou coberta",
+  escolha Inseminação ou Cobertura e informe a data.
+- Também dá para informar a data do último parto da vaca, ao cadastrar ou ao editar. É opcional.
+  Ao usar "Registrar parto", essa data é preenchida sozinha.
+- Previsão do parto = data da inseminação ou cobertura + 283 dias.
+- Data de secagem = 60 dias (2 meses) antes do parto. Vale para vacas em lactação ou prenhas.
+  Vaca que já está seca não tem data de secagem.
+- Vaca prenha sem data de inseminação: dá para informar a previsão do parto à mão.
+- Bezerros e bezerras: o cadastro pede a DATA DE NASCIMENTO (e não anos e meses) e
+  "desmamar com quantos dias de vida". Data do desmame = nascimento + esses dias.
+- Se a vaca não emprenhou, abra o animal e toque em "Não emprenhou" (ou edite e desmarque a inseminação).
+- Quando a data chegar, abra o animal e use os botões: "Registrar parto" (cadastra a cria e volta a
+  mãe para lactação), "Passar para seca" ou "Marcar como desmamado". O aviso sai do calendário.
+
+AVISOS (notificações no celular, como uma mensagem)
+- Na tela Calendário, toque em "Ativar avisos" e permita as notificações. Chega na hora uma notificação de teste.
+- Depois disso, o servidor do app manda a notificação sozinho, todo dia por volta das 7h (no horário do aparelho),
+  quando houver parto, secagem ou desmame para hoje, para amanhã ou atrasado. Ela chega MESMO COM O APP FECHADO.
+- Ative em cada aparelho em que quiser receber (celular, tablet, computador). Ao sair da conta, o aparelho para de receber.
+- O botão "Enviar aviso de teste" no Calendário manda uma notificação na hora para conferir se está chegando.
+- No iPhone, os avisos só funcionam com o app instalado na Tela de Início (iOS 16.4 ou mais novo):
+  instale, abra pelo ícone e ative os avisos ali.
+- Se a notificação não aparecer: confira se as notificações do navegador (ou do app instalado) estão liberadas
+  nas configurações do celular e se o modo "não perturbe" ou a economia de bateria não estão bloqueando.
+
+COMO TESTAR NO COMPUTADOR (antes de publicar)
+O login e a sincronização precisam do servidor, então o app agora roda pelo link publicado no Netlify
+(ou com "netlify dev" para quem desenvolve). Abrir o index.html direto do computador não funciona mais.
+
+COMO PUBLICAR (Netlify)
+O projeto agora tem servidor e banco de dados, então é publicado pelo repositório (não mais arrastando a pasta).
+Cada atualização do repositório publica o app, o servidor e as mudanças do banco de dados juntos.
+
+COMO INSTALAR NO CELULAR OU COMPUTADOR
+- Android (Chrome): abra o link, toque no menu (três pontinhos) e em "Instalar app".
+- iPhone (Safari): abra o link, toque em Compartilhar e em "Adicionar à Tela de Início".
+- Computador (Chrome ou Edge): clique no ícone de instalar na barra de endereço.
+
+ONDE FICAM OS DADOS
+Os dados ficam na nuvem (banco de dados do Netlify), ligados à conta do produtor.
+- Trocar de aparelho ou limpar o navegador não perde nada: é só entrar de novo na conta.
+- Cada aparelho guarda uma cópia para abrir rápido e funcionar sem internet.
+- O backup em arquivo continua disponível como cópia extra, e restaurar um backup vale para todos os aparelhos.
+
+COMO ATUALIZAR O APP DEPOIS
+As atualizações são publicadas pelo repositório do projeto.
+Se o app instalado não mudar logo, feche-o por completo e abra de novo (às vezes duas vezes).
+Os dados ficam na conta e não são apagados em atualizações.
+
+ARQUIVOS
+public/ ... o app (index.html, styles.css, app.js, calendario.js, db.js, sincronizacao.js, sw.js, ícones)
+src/identidade.js ... login (Netlify Identity), empacotado em public/identidade.js na publicação
+netlify/server/index.ts ... servidor de sincronização (/api/sync e /api/eventos) e dos avisos (/api/push)
+lib/avisos.ts e lib/webpush.ts ... conta os avisos do dia e envia as notificações
+netlify/functions/avisos-diarios.mts ... envio automático dos avisos (roda a cada 15 minutos)
+db/schema.ts e netlify/database/migrations ... tabela do banco de dados e regras de segurança

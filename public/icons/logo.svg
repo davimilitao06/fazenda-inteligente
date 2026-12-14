@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5a39"/><stop offset="1" stop-color="#0d2a1e"/></linearGradient>
+  <radialGradient id="b" cx="1" cy="0" r=".7"><stop offset="0" stop-color="#f6cc2a" stop-opacity=".18"/><stop offset="1" stop-color="#f6cc2a" stop-opacity="0"/></radialGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/><rect width="512" height="512" rx="112" fill="url(#b)"/>
+  <g transform="translate(118.55 89.60) scale(0.44698)">
+  <defs>
+    <clipPath id="sc"><path d="M0,447 C120,425 270,428 360,455 C430,440 540,438 615,462 L615,548 L338,752 C300,690 220,590 75,536 L6,478 Z"/></clipPath>
+    <mask id="sm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="660" height="800">
+      <rect x="-20" y="-20" width="660" height="800" fill="#fff"/>
+      <g fill="none" stroke="#000" stroke-linecap="round">
+        <path stroke-width="18" d="M-10,465 C150,452 380,495 570,650"/>
+        <path stroke-width="18" d="M60,522 C200,518 350,580 480,730"/>
+        <path stroke-width="16" d="M362,458 C460,478 560,525 640,595"/>
+        <path stroke-width="8" d="M215,275 C260,300 290,325 305,350"/>
+        <path stroke-width="8" d="M462,272 C420,298 395,320 378,345"/>
+      </g>
+    </mask>
+  </defs>
+  <g fill="none" stroke="#f6cc2a" stroke-width="32" stroke-linecap="round">
+    <path d="M299,174 A64,64 0 0 1 397,174"/>
+    <path d="M251,133 A127,127 0 0 1 445,133"/>
+    <path d="M203,93 A190,190 0 0 1 493,93"/>
+  </g>
+  <circle cx="348" cy="215" r="25" fill="#f6cc2a"/>
+  <g mask="url(#sm)">
+    <path d="M100,184 C210,186 305,240 320,376 C220,388 112,330 100,184 Z" fill="#7cc892"/>
+    <path d="M588,196 C522,334 432,388 360,377 C368,248 470,198 588,196 Z" fill="#7cc892"/>
+    <path d="M345,458 C345,420 338,395 318,370 M345,458 C345,420 350,395 366,372" stroke="#7cc892" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <g clip-path="url(#sc)">
+      <rect x="0" y="400" width="615" height="356" fill="#4fa872"/>
+      <path d="M0,400 L615,400 L615,760 L500,760 C420,620 250,520 0,515 Z" fill="#4fa872"/>
+      <path d="M60,522 C200,518 350,580 480,730 L340,760 L0,760 Z" fill="#3a8f5c"/>
+      <path d="M362,458 C460,478 560,525 640,595 L640,400 L362,400 Z" fill="#f6cc2a"/>
+    </g>
+  </g></g>
+</svg>
