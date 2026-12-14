@@ -80,7 +80,7 @@ export async function enviarNotificacao(insc: Inscricao, texto: string, op: Opco
   if (op.topic) cab.topic = op.topic;
   let res: Response;
   try {
-    res = await fetch(insc.endpoint, { method: "POST", headers: cab, body: corpo, signal: AbortSignal.timeout(op.timeout ?? 10_000) });
+    res = await fetch(insc.endpoint, { method: "POST", headers: cab, body: new Uint8Array(corpo), signal: AbortSignal.timeout(op.timeout ?? 10_000) });
   } catch (e) {
     throw new ErroPush(0, `Sem resposta do serviço de notificações: ${(e as Error).message}`);
   }

@@ -191,7 +191,7 @@ function aplicar(atual: Estado | undefined, m: Mudanca): { novo: Estado | null; 
   const mesclado: Record<string, unknown> = { ...atual.dados };
   for (const c of m.campos) {
     if (c === "id") continue;
-    if (Object.prototype.hasOwnProperty.call(dados, c)) mesclado[c] = dados[c];
+    if (Object.prototype.hasOwnProperty.call(dados, c)) (mesclado as Record<string, unknown>)[c] = (dados as Record<string, unknown>)[c];
     else delete mesclado[c];
   }
   mesclado.id = m.id;
